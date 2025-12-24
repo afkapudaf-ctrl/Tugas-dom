@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+  <h1 id="teks">hallo,klik here</h1>
+  <button onclick="gantiwarna()">ganti warna
+</button>
+<br>
+<br>
+<label>pilih warna sendiri</label><br>
+<input type="color" id="pilih warna" onchange="warnaManual()">
+
+<script>
+  // daftar warna otomatis
+  const warna = ["aqua", "pink","red","blue","brown","green"]
+  let indexwarna = 0;
+  function gantiwarna() {
+    documen.getElementById("teks").style.color= warna[indexwarna]; indexwarna++;
+    
+    // jika sudah sampai warna terakhir, ulqng dari awal 
+    if (indexwarna >= warna.length ){
+      indexwarna = 0;
+    }
+  }
+  function warnamanual(){
+    const warnaUser = document.getElementById("pilihwarna").value;
+    document.getElementById("teks").style.color = warnaUser;
+  }
+</script>
+  
+  
+  
+</body>
+</html>
